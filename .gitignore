@@ -1,0 +1,8 @@
+/target
+/node_modules
+/models/*.gguf
+/models/.cache/
+/benchmarks/screenshots/
+/benchmarks/results.json
+*.db
+.reflect/

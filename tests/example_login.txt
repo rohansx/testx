@@ -1,0 +1,8 @@
+name: github login flow
+url: https://github.com/login
+
+steps:
+  - enter "test@example.com" in the username or email field
+  - enter "testpassword123" in the password field
+  - click the sign in button
+  - verify an error message appears

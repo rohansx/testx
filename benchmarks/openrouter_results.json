@@ -1,0 +1,152 @@
+{
+  "model": "bytedance/ui-tars-1.5-7b",
+  "cost": 0.0012958,
+  "pass": 11,
+  "partial": 0,
+  "fail": 0,
+  "results": [
+    {
+      "status": "PASS",
+      "file": "01_google.png",
+      "element": "the search bar",
+      "difficulty": "easy",
+      "coords": [
+        636,
+        275
+      ],
+      "raw": "(636,275)",
+      "elapsed_sec": 2.21,
+      "cost": 0.0001251
+    },
+    {
+      "status": "PASS",
+      "file": "02_github_login.png",
+      "element": "the Sign in button",
+      "difficulty": "easy",
+      "coords": [
+        643,
+        347
+      ],
+      "raw": "(643,347)",
+      "elapsed_sec": 1.0,
+      "cost": 0.0001252
+    },
+    {
+      "status": "PASS",
+      "file": "02_github_login.png",
+      "element": "the username or email input field",
+      "difficulty": "easy",
+      "coords": [
+        658,
+        209
+      ],
+      "raw": "(658,209)",
+      "elapsed_sec": 0.98,
+      "cost": 0.0001254
+    },
+    {
+      "status": "COORDS",
+      "file": "03_dashboard.png",
+      "element": "the email input field",
+      "difficulty": "medium",
+      "coords": [
+        251,
+        413
+      ],
+      "raw": "(251,413)",
+      "elapsed_sec": 1.14,
+      "cost": 0.0001252
+    },
+    {
+      "status": "COORDS",
+      "file": "04_ecommerce.png",
+      "element": "the add to cart button",
+      "difficulty": "medium",
+      "coords": [
+        1130,
+        568
+      ],
+      "raw": "(1130,568)",
+      "elapsed_sec": 1.35,
+      "cost": 0.0001255
+    },
+    {
+      "status": "COORDS",
+      "file": "05_form.png",
+      "element": "the first text input field",
+      "difficulty": "medium",
+      "coords": [
+        210,
+        25
+      ],
+      "raw": "(210,25)",
+      "elapsed_sec": 0.9,
+      "cost": 0.0001251
+    },
+    {
+      "status": "COORDS",
+      "file": "06_modal.png",
+      "element": "the Launch demo modal button",
+      "difficulty": "medium",
+      "coords": [
+        370,
+        236
+      ],
+      "raw": "(370,236)",
+      "elapsed_sec": 1.52,
+      "cost": 0.0001253
+    },
+    {
+      "status": "COORDS",
+      "file": "07_dropdown.png",
+      "element": "a dropdown toggle button",
+      "difficulty": "medium",
+      "coords": [
+        1123,
+        372
+      ],
+      "raw": "(1123,372)",
+      "elapsed_sec": 1.29,
+      "cost": 0.0001254
+    },
+    {
+      "status": "COORDS",
+      "file": "08_dark_theme.png",
+      "element": "the Sign up button",
+      "difficulty": "easy",
+      "coords": [
+        1218,
+        36
+      ],
+      "raw": "(1218,36)",
+      "elapsed_sec": 1.6,
+      "cost": 0.0001252
+    },
+    {
+      "status": "COORDS",
+      "file": "09_data_table.png",
+      "element": "the Next button for pagination",
+      "difficulty": "medium",
+      "coords": [
+        1093,
+        541
+      ],
+      "raw": "(1093,541)",
+      "elapsed_sec": 1.57,
+      "cost": 0.0001255
+    },
+    {
+      "status": "COORDS",
+      "file": "10_mobile.png",
+      "element": "the hamburger menu icon",
+      "difficulty": "hard",
+      "coords": [
+        28,
+        31
+      ],
+      "raw": "(28,31)",
+      "elapsed_sec": 1.07,
+      "cost": 4.2900000000000006e-05
+    }
+  ]
+}

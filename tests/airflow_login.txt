@@ -1,0 +1,10 @@
+name: airflow login
+url: http://localhost:8081
+
+steps:
+  - enter admin in the username field
+  - enter admin in the password field
+  - click the Sign In button
+  - verify the DAGs page is visible
+  - click on DAGs in the navigation bar
+  - verify a list of DAGs is shown
